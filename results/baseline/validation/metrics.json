@@ -1,0 +1,8 @@
+{
+    "split": "validation",
+    "loss": 0.0976478538039315,
+    "accuracy": 0.9772,
+    "samples": 10000,
+    "correct": 9772,
+    "incorrect": 228
+}

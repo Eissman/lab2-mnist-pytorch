@@ -1,0 +1,44 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Datasets
+data/
+
+# TensorBoard logs
+runs/
+
+# Model checkpoints
+checkpoints/**
+!checkpoints/advanced_relu_bn_controls/
+!checkpoints/advanced_relu_bn_controls/best_model.pt
+!checkpoints/fashion_mnist_baseline/
+!checkpoints/fashion_mnist_baseline/best_model.pt
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment variables
+.env

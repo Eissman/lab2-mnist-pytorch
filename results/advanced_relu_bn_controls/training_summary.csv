@@ -1,0 +1,2 @@
+experiment,activation,dropout,batch_norm,optimizer,initial_learning_rate,final_learning_rate,max_epochs,completed_epochs,best_epoch,train_accuracy,val_accuracy,train_loss,val_loss,training_time_seconds
+advanced_relu_bn_controls,relu,0.0,True,SGD,0.1,0.00625,30,30,25,0.99932,0.9848,0.0034031442341511137,0.05890644604014233,171.507287800021
